@@ -18,7 +18,7 @@ RUN npx vite build
 EXPOSE 8080
 
 # Comando para producción - servir archivos estáticos
-CMD ["npm", "run", "preview", "--", "--host", "0.0.0.0", "--port", "${PORT:-8080}"]
+CMD ["npm", "run", "preview", "--", "--host", "0.0.0.0", "--port", "8080"]
 # CMD ["sh", "-c", "npm run preview -- --host 0.0.0.0 --port ${PORT:-5173}"]
 
 

@@ -5,7 +5,7 @@ services:
   web:
     build: 
       context: .
-      dockerfile: Dockerfile.prod
+      dockerfile: Dockerfile
     container_name: realtime_avatar
     ports:
       - "8080:8080"
