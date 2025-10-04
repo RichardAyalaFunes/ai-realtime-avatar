@@ -1,0 +1,14 @@
+# Proyecto de producción - agent
+name: realtime_avatar
+
+services:
+  web:
+    build: 
+      context: .
+      dockerfile: Dockerfile.prod
+    container_name: realtime_avatar
+    ports:
+      - "8080:8080"
+    environment:
+      - NODE_ENV=production
+      - PORT=8080
